@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "id": "ucsb-math-111a-n-a",
+  "title": "Math 111A: Group Theory",
+  "school": "UCSB",
+  "course": "MATH 111A",
+  "term": "N/A",
+  "instructor": "N/A",
+  "covers": "UCSB Math 111A (Abstract Algebra: Group Theory), Dummit & Foote Ch. 1–6, at the level of the final exam. Write mathematics in the course notation: every bracket as \\left( \\right), \\left[ \\right], \\left\\{ \\right\\}, \\left| \\right|; displays as $$ … $$ with the sentence punctuation inside after \\, ; \\varepsilon, \\phi, \\to, \\implies, \\iff, \\subseteq, \\setminus; H\\leq G for a subgroup, N\\trianglelefteq G for a normal subgroup, \\left[G:H\\right] for the index, \\left|G\\right| for the order of a group, \\ord\\left(x\\right) for the order of an element, \\Orb, \\Stab, \\Fix, \\ker, \\im, \\operatorname{Aut}, \\mathbb{Z}_n for the cyclic group of order n; proofs in short blocks with bold run-in labels (**Forward:**, **Backward:**, **Closure:**, **Identity:**, **Inverse:**, **Case 1:**).",
+  "sections": 21,
+  "written": 21,
+  "made": "2026-12-22",
+  "version": 1,
+  "file": "ucsb-math-111a-n-a.json"
+ }
+]
