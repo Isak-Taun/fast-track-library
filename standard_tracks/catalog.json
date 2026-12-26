@@ -1,16 +1,74 @@
 [
  {
-  "id": "ucsb-math-111a-n-a",
-  "title": "Math 111A: Group Theory",
+  "id": "ucsb-cmpsc-138",
+  "title": "CMPSC 138: Automata & Formal Languages",
+  "school": "UCSB",
+  "course": "CMPSC 138",
+  "covers": "Sipser, Introduction to the Theory of Computation, Ch. 0–6",
+  "sections": 13,
+  "written": 13,
+  "made": "2026-12-25",
+  "version": 1,
+  "file": "ucsb-cmpsc-138.json"
+ },
+ {
+  "id": "ucsb-math-111a",
+  "title": "MATH 111A: Abstract Algebra",
   "school": "UCSB",
   "course": "MATH 111A",
-  "term": "N/A",
-  "instructor": "N/A",
-  "covers": "UCSB Math 111A (Abstract Algebra: Group Theory), Dummit & Foote Ch. 1–6, at the level of the final exam. Write mathematics in the course notation: every bracket as \\left( \\right), \\left[ \\right], \\left\\{ \\right\\}, \\left| \\right|; displays as $$ … $$ with the sentence punctuation inside after \\, ; \\varepsilon, \\phi, \\to, \\implies, \\iff, \\subseteq, \\setminus; H\\leq G for a subgroup, N\\trianglelefteq G for a normal subgroup, \\left[G:H\\right] for the index, \\left|G\\right| for the order of a group, \\ord\\left(x\\right) for the order of an element, \\Orb, \\Stab, \\Fix, \\ker, \\im, \\operatorname{Aut}, \\mathbb{Z}_n for the cyclic group of order n; proofs in short blocks with bold run-in labels (**Forward:**, **Backward:**, **Closure:**, **Identity:**, **Inverse:**, **Case 1:**).",
-  "sections": 21,
-  "written": 21,
-  "made": "2026-12-22",
+  "covers": "Dummit & Foote, Abstract Algebra, Ch. 0–6",
+  "sections": 13,
+  "written": 13,
+  "made": "2026-12-25",
   "version": 1,
-  "file": "ucsb-math-111a-n-a.json"
+  "file": "ucsb-math-111a.json"
+ },
+ {
+  "id": "ucsb-math-118a",
+  "title": "MATH 118A: Real Analysis",
+  "school": "UCSB",
+  "course": "MATH 118A",
+  "covers": "Rudin, Principles of Mathematical Analysis, Ch. 1–4",
+  "sections": 13,
+  "written": 13,
+  "made": "2026-12-25",
+  "version": 1,
+  "file": "ucsb-math-118a.json"
+ },
+ {
+  "id": "ucsb-math-147a",
+  "title": "MATH 147A: Differential Geometry of Curves and Surfaces",
+  "school": "UCSB",
+  "course": "MATH 147A",
+  "covers": "Pressley, Elementary Differential Geometry, Ch. 1–2 & 4–8",
+  "sections": 13,
+  "written": 13,
+  "made": "2026-12-25",
+  "version": 1,
+  "file": "ucsb-math-147a.json"
+ },
+ {
+  "id": "ucsb-math-147b",
+  "title": "MATH 147B: Differential Geometry of Curves and Surfaces",
+  "school": "UCSB",
+  "course": "MATH 147B",
+  "covers": "Pressley, Elementary Differential Geometry, Ch. 9–13",
+  "sections": 13,
+  "written": 13,
+  "made": "2026-12-25",
+  "version": 1,
+  "file": "ucsb-math-147b.json"
+ },
+ {
+  "id": "ucsb-math-221a",
+  "title": "MATH 221A: Foundations of Topology",
+  "school": "UCSB",
+  "course": "MATH 221A",
+  "covers": "Munkres, Topology, Ch. 1–8",
+  "sections": 13,
+  "written": 13,
+  "made": "2026-12-25",
+  "version": 1,
+  "file": "ucsb-math-221a.json"
  }
 ]
