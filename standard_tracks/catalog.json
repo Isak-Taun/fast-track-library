@@ -24,6 +24,30 @@
   "file": "ucsb-math-111a.json"
  },
  {
+  "id": "ucsb-math-115a",
+  "title": "MATH 115A: Introduction to Number Theory",
+  "school": "UCSB",
+  "course": "MATH 115A",
+  "covers": "Silverman, A Friendly Introduction to Number Theory, Ch. 5–12 & 16–22",
+  "sections": 13,
+  "written": 13,
+  "made": "2026-12-26",
+  "version": 1,
+  "file": "ucsb-math-115a.json"
+ },
+ {
+  "id": "ucsb-math-115b",
+  "title": "MATH 115B: Introduction to Number Theory",
+  "school": "UCSB",
+  "course": "MATH 115B",
+  "covers": "Silverman, A Friendly Introduction to Number Theory, Ch. 23–35 & 44–45",
+  "sections": 13,
+  "written": 13,
+  "made": "2026-12-26",
+  "version": 1,
+  "file": "ucsb-math-115b.json"
+ },
+ {
   "id": "ucsb-math-118a",
   "title": "MATH 118A: Real Analysis",
   "school": "UCSB",
