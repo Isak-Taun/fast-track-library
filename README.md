@@ -2,6 +2,8 @@
 
 Ready-made revision tracks for [Fast Track](https://claude.ai/artifact/KxTASqTVjZbJ65G1BzEWc1), shared by the people who built them. A track is a course split into sections: short explanations, worked examples and checks (multiple choice, true or false, calculations and proofs, with their answers). Starting a track from here costs nothing: it is already written.
 
+How Fast Track itself works, in plain language (building a track from your files, checks, grading, the review pile, where your data lives, what it costs): [Fast_Track_README.md](Fast_Track_README.md).
+
 ## Studying a track
 
 In the local version of Fast Track, open **Home → Library → Shared on GitHub** and press **Download** next to a track. It is copied into your tracks with fresh progress. (The claude.ai version can't read from GitHub, because claude.ai pages can't reach other sites; it lists only the tracks that come with it.)
