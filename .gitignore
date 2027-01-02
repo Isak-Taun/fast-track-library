@@ -1,0 +1,5 @@
+# Never commit an API key: keep fast_track.key.js (or any file holding the key) out of this repository.
+fast_track.key.js
+*.key.js
+*Claude API Key*
+node_modules/
