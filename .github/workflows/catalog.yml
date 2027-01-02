@@ -1,5 +1,6 @@
 name: Rebuild the catalog
-# After a track is accepted (merged into main), catalog.json, the list Fast Track reads, is rebuilt and committed.
+# After a track is accepted (merged into main) or uploaded, catalog.json, the list Fast Track reads, is rebuilt and
+# committed. A Transfer file uploaded by mistake is first turned into a library track file (tools/convert_transfers.mjs).
 on:
   push:
     branches: [main]
@@ -17,14 +18,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - run: node tools/convert_transfers.mjs
       - run: node tools/validate.mjs --all
       - run: node tools/build_catalog.mjs
-      - name: Commit catalog.json if it changed
+      - name: Commit the converted tracks and catalog.json if they changed
         run: |
-          if ! git diff --quiet -- standard_tracks/catalog.json; then
+          git add -A standard_tracks
+          if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add standard_tracks/catalog.json
-            git commit -m "Rebuild catalog.json"
+            git commit -m "Convert uploaded Transfer files and rebuild catalog.json"
             git push
           fi

@@ -60,6 +60,18 @@
   "file": "ucsb-math-118a.json"
  },
  {
+  "id": "ucsb-math-137a",
+  "title": "MATH 137A: Graph and Network Theory",
+  "school": "UCSB",
+  "course": "MATH 137A",
+  "covers": "Wilson, Introduction to Graph Theory, Ch. 1–6 & 8",
+  "sections": 13,
+  "written": 13,
+  "made": "2027-01-02",
+  "version": 1,
+  "file": "ucsb-math-137a.json"
+ },
+ {
   "id": "ucsb-math-147a",
   "title": "MATH 147A: Differential Geometry of Curves and Surfaces",
   "school": "UCSB",
@@ -94,5 +106,65 @@
   "made": "2026-12-25",
   "version": 1,
   "file": "ucsb-math-221a.json"
+ },
+ {
+  "id": "ucsb-math-232a",
+  "title": "MATH 232A: Algebraic Topology",
+  "school": "UCSB",
+  "course": "MATH 232A",
+  "covers": "Hatcher, Algebraic Topology, Ch. 2",
+  "sections": 13,
+  "written": 13,
+  "made": "2027-01-02",
+  "version": 1,
+  "file": "ucsb-math-232a.json"
+ },
+ {
+  "id": "ucsb-math-cs-108a",
+  "title": "MATH CS 108A: Advanced Linear Algebra I",
+  "school": "UCSB",
+  "course": "MATH CS 108A",
+  "covers": "Friedberg, Insel & Spence, Linear Algebra, Ch. 1–3",
+  "sections": 13,
+  "written": 13,
+  "made": "2027-01-02",
+  "version": 1,
+  "file": "ucsb-math-cs-108a.json"
+ },
+ {
+  "id": "ucsb-math-cs-108b",
+  "title": "MATH CS 108B: Advanced Linear Algebra II",
+  "school": "UCSB",
+  "course": "MATH CS 108B",
+  "covers": "Friedberg, Insel & Spence, Linear Algebra, Ch. 4–7",
+  "sections": 13,
+  "written": 13,
+  "made": "2027-01-02",
+  "version": 1,
+  "file": "ucsb-math-cs-108b.json"
+ },
+ {
+  "id": "ucsb-math-cs-121",
+  "title": "MATH CS 121: Probability",
+  "school": "UCSB",
+  "course": "MATH CS 121",
+  "covers": "Ghahramani, Fundamentals of Probability with Stochastic Processes, Ch. 1–11",
+  "sections": 13,
+  "written": 13,
+  "made": "2027-01-02",
+  "version": 1,
+  "file": "ucsb-math-cs-121.json"
+ },
+ {
+  "id": "ucsb-math-cs-128",
+  "title": "MATH CS 128: Logic and Set Theory",
+  "school": "UCSB",
+  "course": "MATH CS 128",
+  "covers": "Enderton, A Mathematical Introduction to Logic, Ch. 1–2; Enderton, Elements of Set Theory, Ch. 1–4 & 6–8",
+  "sections": 13,
+  "written": 13,
+  "made": "2027-01-02",
+  "version": 1,
+  "file": "ucsb-math-cs-128.json"
  }
 ]
